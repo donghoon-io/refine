@@ -1,0 +1,8 @@
+beautifulsoup4
+fastapi
+google-genai
+numpy
+pydantic
+scikit-learn
+scipy
+uvicorn

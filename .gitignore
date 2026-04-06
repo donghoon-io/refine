@@ -1,0 +1,26 @@
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+.python-version
+.venv/
+venv/
+
+# Environment and secrets
+.env
+.env.*
+
+# Local research assets and generated data
+backend/data/
+backend/*.npy
+
+# Frontend dependencies and build outputs
+frontend/node_modules/
+frontend/src/build/
+frontend/public/code.js
+frontend/public/index.html
+
+# Logs
+*.log
+npm-debug.log*

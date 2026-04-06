@@ -1,0 +1,10 @@
+{
+  "name": "ReFinE",
+  "api": "1.0.0",
+  "main": "code.js",
+  "editorType": ["figma"],
+  "ui": "index.html",
+  "id": "1472545846341907343",
+  "networkAccess": { "allowedDomains": ["*"], "reasoning": "AI" },
+  "documentAccess": "dynamic-page"
+}
