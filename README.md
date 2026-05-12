@@ -114,3 +114,14 @@ npm run dev
 ```
 
 Use `npm run build` to generate the production plugin bundle.
+
+## Citation
+
+```bibtex
+@inproceedings{refine,
+  title = {ReFinE: Streamlining UI Mockup Iteration with Research Findings},
+  author = {Shin, Donghoon and Guo, Gloria and Lee, Jaewook and Wang, Lucy Lu and Hsieh, Gary},
+  booktitle = {Proceedings of the 2026 ACM Designing Interactive Systems Conference},
+  year = {2026}
+}
+```
