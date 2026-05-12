@@ -1,5 +1,7 @@
 # ReFinE
 
+[![DOI:10.1145/3800645.3812860](https://badgen.net/badge/DOI/10.1145%2F3800645.3812860/blue)](https://doi.org/10.1145/3800645.3812860)
+
 ReFinE is a Figma plugin and FastAPI backend for turning UI screenshots into structured design context, retrieving research-backed implications, and generating actionable design suggestions.
 
 ## Model Setup
